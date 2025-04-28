@@ -19,7 +19,8 @@
 1. Primary Index: created automatically when we define a primary key in the table. hence making sure the values of the column are unique and not null.
 2. Unique Index: makes sure the column values are unique while inserting or updating. use when you want the values of the column should be unique, but do not want it as the primary key.
 3. Full text Index: used for columns with a large quantity of text, but performs searching.   
-`create fulltext index idx_fulltext_column_name on table_name (text_column_name);`
+`create fulltext index idx_fulltext_column_name on table_name (text_column_name);`   
+`select * from table_name where match(column_name) against(input_string);`
 4. Composite Index: create on one or more columns(multi-column indexes), for eg, on first_name and last_name
 5. Spatial Index: created on geographic data(mapping, location-based services, geographic info systems)   
 `create spatial index idx_spatial_column_name on table_name (spatial_column_name);`
