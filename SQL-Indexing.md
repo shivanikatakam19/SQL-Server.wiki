@@ -15,7 +15,7 @@
 > syntax: `create unique index index_name on table_name(column_name)`   
 > example: `create unique index employee_id_unique_idx on employees(employee_id)`
 
-**Types of Indexes:**\
+**Types of Indexes:**
 1. Primary Index: created automatically when we define a primary key in the table. hence making sure the values of the column are unique and not null.
 2. Unique Index: makes sure the column values are unique while inserting or updating. use when you want the values of the column should be unique, but do not want it as the primary key.
 3. Full text Index: used for columns with a large quantity of text, but performs searching.   
