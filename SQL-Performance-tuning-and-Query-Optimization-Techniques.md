@@ -24,7 +24,7 @@ Ways to Find Slow SQL Queries in SQL Server
     * DVM's(Dynamic Management Views) helps identifying slow running queries, execution plans and resource consumption.
 
 ### Query Optimization Techniques
-1. **select fields instead of select** - use select column_names instead of select * to improve the performance.
+1. **select fields instead of select* ** - use select column_names instead of select * to improve the performance.
 2. **Avoid select distinct:** - Even though distinct keyword removes duplicates it requires a lot of computing power to achieve this goal.
 3. **use inner join instead of where for joins** - `SELECT GFG1.CustomerID, GFG1.Name, GFG1.LastSaleDate FROM GFG1, GFG2 WHERE GFG1.CustomerID = GFG2.CustomerID` instead use `SELECT GFG1.CustomerID, GFG1.Name, GFG1.LastSaleDate FROM GFG1 INNER JOIN GFG2 ON GFG1.CustomerID = GFG2.CustomerID`
 4. **use where instead of having** - where filters the data before aggregation executing the query faster.
